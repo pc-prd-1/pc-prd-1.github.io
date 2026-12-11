@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{l as n}from"./8USKSWVB.js";import{t as o}from"./DL_YKBO8.js";function t(){const t=n(),{connectAndLogin:r}=o();return{requireHlLogin:function(){return!!t.isConnectLogin||(r(),!1)}}}export{t};
